@@ -18,11 +18,13 @@ OmidForge's proprietary application code remains separately licensed. Nothing in
 
 ## Availability
 
-Source materials and supporting documentation are currently being prepared for the initial commercial release.
+Upstream source archives for PySide6, Shiboken6 and Qt 6.12.1 together with SHA-256 checksums are available in the [Releases](https://github.com/OmidZarshoy/OmidForge-Open-Source/releases) section.
+
+Complete corresponding-source verification and supporting documentation are pending.
 
 ## Contact
 
 - Website: https://omidforge.com
-- Email: omidforge@gmail.com
+- Email: info@omidforge.com
 
 **OmidForge — Your Business. Forged Better.**
